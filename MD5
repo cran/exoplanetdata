@@ -1,0 +1,16 @@
+0baf30ed3ded928cb3c54e7b40200aeb *DESCRIPTION
+f0dd4debc098e0ccf14c2949236cd6a2 *LICENSE
+dc21c19f0d6968ee25d441b2cf46017d *NAMESPACE
+748880666b31125900edabfb1d7578a8 *NEWS.md
+c3527d7f11d476244df6e818a800101f *R/data.R
+0f2515c96a64b17a8040135e877d1f48 *R/exoplanetdata-package.R
+06bf6da149dcee83a05f042bf06832a6 *README.md
+0e8056dad7e62dce8814306a8af6c2b0 *data/planets.rda
+74b4cc51a9acb85a8d74ad933db889df *data/stars.rda
+b7ae63b75adb5826ef76b33b1022cfbb *inst/extdata/data_dictionary.md
+4d5c38b65707c4eec066ffa8bbd2ff71 *inst/extdata/data_dictionary_planets.csv
+fe18afc6c31054f14fdfd55b1c4daf48 *inst/extdata/data_dictionary_stars.csv
+bfb006a29045b789c894ad642ba1ed76 *man/exoplanetdata-package.Rd
+b51dd810ecb58527dcf62a50ba00a9f2 *man/figures/logo.png
+05340fd616918bc89473d3e51eda3e75 *man/planets.Rd
+b02533346fd1a599842f794754d9a18b *man/stars.Rd
